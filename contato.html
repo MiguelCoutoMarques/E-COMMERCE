@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTech - Contato</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="contato.css">
+      <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+      <meta name="author" content="Miguel Couto Marques">
+</head>
+<body>
+    <!---MIGUEL COUTO MARQUES 2A1 36-->
+<!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+           <a href="#"> <img src="image 56.png" width="218.11px" height="86.33px"></a> 
+            </div>
+            
+            <nav class="nav">
+                 <a href="index.html" class="nav-link nav-inicio">
+                    <span>Início</span>
+                </a>
+                <a href="contato.html" class="nav-link">
+                    <span>Contato</span>
+                </a>
+                <a href="login.html" class="nav-link">
+                    <span>Cadastro</span>
+                </a>
+                <a href="about.html" class="nav-link">
+                    <span>Quem Somos</span>
+                </a>
+            </nav>
+            
+            <div class="header-actions">
+                
+                <button class="search-btn" title="Buscar" onclick="window.location.href='busca.html'">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="cart-btn" title="Carrinho" onclick="window.location.href='carrinho.html'">
+                    <i class="fa fa-shopping-cart"></i> 
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span> > </span>
+        <span>Contact Us</span>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+    <div class="main-container">
+        <!-- LEFT SIDE -->
+        <div class="left-side">
+            <h1 class="title">Contact Us</h1>
+            <p class="description">We love hearing from you, our Shop customers.</p>
+            <p class="description">Please contact us and we will make sure to get back to you as soon as we possibly can.</p>
+
+            <!-- FORM -->
+            <form class="form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Your Name *</label>
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Email *</label>
+                        <input type="email" placeholder="Your Name" required>
+                    </div>
+                </div>
+
+                <div class="form-group full">
+                    <label>Your Phone Number</label>
+                    <input type="tel" placeholder="Your Phone">
+                </div>
+
+                <div class="form-group full">
+                    <label>What's on your mind? *</label>
+                    <textarea placeholder="Just us a note and we'll get back to you as quickly as possible" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Submit</button>
+            </form>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="right-side">
+            <!-- ADDRESS -->
+            <div class="info-item">
+                <i class="fas fa-map-pin"></i>
+                <div>
+                    <h3>Address:</h3>
+                    <p>1234 Street Address City Address, 1234</p>
+                </div>
+            </div>
+
+            <!-- PHONE -->
+            <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h3>Phone:</h3>
+                    <p>(001)234 5678</p>
+                </div>
+            </div>
+
+            <!-- HOURS -->
+            <div class="info-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <h3>We are open:</h3>
+                    <p>Monday - Thursday: 9:00 AM - 5:30 PM<br>Friday 9:00 AM - 6:00 PM<br>Saturday: 11:00 AM - 5:00 PM</p>
+                </div>
+            </div>
+
+            <!-- EMAIL -->
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h3>E-mail:</h3>
+                    <p><a href="mailto:shop@email.com">shop@email.com</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+<footer class="footer">
+    <!-- NEWSLETTER SECTION -->
+    <div class="newsletter-section">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Sign Up To Our Newsletter.</h2>
+                <p class="newsletter-subtitle">Be the first to hear about the latest offers.</p>
+            </div>
+
+            <div class="newsletter-form">
+                <input type="email" placeholder="Your Email" class="email-input">
+                <button class="subscribe-btn">Subscribe</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER CONTENT -->
+    <div class="footer-content">
+        <div class="footer-container">
+            <!-- Coluna 1: Informação -->
+            <div class="footer-column">
+                <h4 class="footer-title">Informação</h4>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">About Zip</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Search</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 2: PC Parts -->
+            <div class="footer-column">
+                <h4 class="footer-title">PC Parts</h4>
+                <ul class="footer-links">
+                    <li><a href="#">CPUs</a></li>
+                    <li><a href="#">Add On Cards</a></li>
+                    <li><a href="#">Hard Drives (Internal)</a></li>
+                    <li><a href="#">Graphic Cards</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Desktop PCs -->
+            <div class="footer-column">
+                <h4 class="footer-title">Desktop PCs</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Custom PCs</a></li>
+                    <li><a href="#">Servers</a></li>
+                    <li><a href="#">MSI All-In-One PCs</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 4: Laptops -->
+            <div class="footer-column">
+                <h4 class="footer-title">Laptops</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Everyday Use Notebooks</a></li>
+                    <li><a href="#">MSI Workstation Series</a></li>
+                    <li><a href="#">MSI Prestige Series</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- SOCIAL ICONS -->
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <a href="#" class="social-link" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

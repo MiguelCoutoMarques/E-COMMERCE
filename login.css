@@ -1,0 +1,58 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{font-family:'Poppins',sans-serif;background-color:#fff;color:#333;}
+
+.container{max-width:1200px;margin:0 auto;padding:48px 20px;}
+
+.breadcrumb{font-size:13px;margin-bottom:48px;color:#999;}
+
+.breadcrumb a{color:#7a7a7a;text-decoration:none;}
+
+.breadcrumb span{color:#ccc;margin:0 6px;}
+
+.title{font-size:32px;font-weight:600;margin-bottom:48px;color:#333;}
+
+.cards-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1040px;}
+
+.card{background-color:#dee2fa4b;padding:40px;border-radius:8px;display:grid;gap:20px;}
+
+.card-title{font-size:16px;font-weight:700;color:#333;}
+
+.card-subtitle{font-size:13px;color:#666;line-height:1.6;}
+
+.form{display:grid;gap:20px;}
+
+.form-group{display:grid;gap:8px;}
+
+.form-group label{font-size:12px;font-weight:600;color:#333;}
+
+.form-group input{padding:12px 15px;border:1px solid #d7d7d7;border-radius:4px;font-size:13px;font-family:'Poppins',sans-serif;background-color:#fff;height:44px;}
+
+.form-group input::placeholder{color:#ccc;}
+
+.form-actions{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;}
+
+.btn-signin{padding:12px 30px;background-color:#0052cc;color:#fff;border:none;border-radius:30px;font-size:13px;font-weight:600;cursor:pointer;transition:all .3s;height:40px;display:flex;align-items:center;}
+
+.btn-signin:hover{background-color:#0041a3;}
+
+.forgot-link{color:#0066cc;text-decoration:none;font-size:13px;transition:color .3s;}
+
+.forgot-link:hover{color:#0052a3;}
+
+.benefits-list{list-style:none;padding:0;margin:0;display:grid;gap:10px;}
+
+.benefits-list li{font-size:13px;color:#666;padding-left:16px;position:relative;}
+
+.benefits-list li:before{content:'•';position:absolute;left:0;color:#333;}
+
+.btn-create{padding:12px 30px;background-color:#0052cc;color:#fff;border:none;border-radius:30px;font-size:13px;font-weight:600;cursor:pointer;transition:all .3s;width:fit-content;height:40px;display:flex;align-items:center;}
+
+.btn-create:hover{background-color:#0041a3;}
+
+.footer {
+    margin-top: 200px;
+    background-color: #000000;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}

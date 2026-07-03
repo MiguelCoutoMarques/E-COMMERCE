@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - MTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="carrinho.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+</head>
+<body>
+
+<!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+           <a href="#"> <img src="image 56.png" width="218.11px" height="86.33px"></a> 
+            </div>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link nav-inicio">
+                    <span>Início</span>
+                </a>
+                <a href="contato.html" class="nav-link">
+                    <span>Contato</span>
+                </a>
+                <a href="login.html" class="nav-link">
+                    <span>Cadastro</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <span>Quem Somos</span>
+                </a>
+            </nav>
+            
+            <div class="header-actions">
+                
+                <button class="search-btn" title="Buscar" onclick="window.location.href='busca.html'">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="cart-btn" title="Carrinho" onclick="window.location.href='carrinho.html'">
+                    <i class="fa fa-shopping-cart"></i> 
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-section">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <span class="separator"> > </span>
+            <span class="current">Login</span>
+        </div>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+    <div class="cart-container">
+        <!-- LEFT SIDE - CART ITEMS -->
+        <div class="cart-main">
+            <h1 class="cart-title">Shopping Cart</h1>
+
+            <!-- CART TABLE -->
+            <div class="cart-table">
+                <div class="cart-header">
+                    <div class="col-item">Item</div>
+                    <div class="col-price">Price</div>
+                    <div class="col-qty">Qtd</div>
+                    <div class="col-subtotal">Subtotal</div>
+                </div>
+
+                <!-- ITEM 1 -->
+                <div class="cart-row">
+                    <div class="col-item">
+                        <div class="item-content">
+                            <div class="item-image">
+                           <a href="produto.html"><img src="prod2.png" alt="Product" width="80" height="80"></a>     
+                            </div>
+                            <div class="item-details">
+                                <p class="item-name">MSI MEG Trident X 105D-1012AU Intel i7 10700K, 2070 SUPER, 32GB RAM, 1TB SSD, Windows 10 Home, Gaming Keyboard and Mouse 3 Years Warranty</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-price">$4,349.00</div>
+                    <div class="col-qty">
+                        <input type="number" value="1" min="1" class="qty-input">
+                    </div>
+                    <div class="col-subtotal">$13,047.00</div>
+                </div>
+
+                <!-- ITEM 2 -->
+                <div class="cart-row">
+                    <div class="col-item">
+                        <div class="item-content">
+                            <div class="item-image">
+                            <a href="produto.html"><img src="prod1.png" alt="Product" width="80" height="80"></a>            
+                            </div>
+                            <div class="item-details">
+                                <p class="item-name">MSI MEG Trident X 105D-1012AU Intel i7 10700K, 2070 SUPER, 32GB RAM, 1TB SSD, Windows 10 Home, Gaming Keyboard and Mouse 3 Years Warranty</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-price">$4,349.00</div>
+                    <div class="col-qty">
+                        <input type="number" value="1" min="1" class="qty-input">
+                    </div>
+                    <div class="col-subtotal">$13,047.00</div>
+                </div>
+            </div>
+
+            <!-- ACTION BUTTONS -->
+            <div class="cart-actions">
+                <button class="btn btn-outline" onclick="window.location.href='busca.html'">Continue Shopping</button>
+                <button class="btn btn-dark">Clear Shopping Cart</button>
+                <button class="btn btn-dark">Update Shopping Cart</button>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE - SUMMARY -->
+        <div class="cart-summary">
+            <h2 class="summary-title">Summary</h2>
+
+            <!-- ESTIMATE SHIPPING -->
+            <div class="summary-section">
+                <h3 class="section-title">Estimate Shipping and Tax</h3>
+                <p class="section-description">Enter your destination to get a shipping estimate.</p>
+                <input type="text" placeholder="Enter destination" class="input-field">
+            </div>
+
+            <!-- DISCOUNT CODE -->
+            <div class="summary-section">
+                <h3 class="section-title">Apply Discount Code</h3>
+                <input type="text" placeholder="Enter code" class="input-field">
+            </div>
+
+            <!-- TOTALS -->
+            <div class="summary-totals">
+                <div class="total-row">
+                    <span class="total-label">Subtotal</span>
+                    <span class="total-value">$13,047.00</span>
+                </div>
+                <div class="total-row">
+                    <span class="total-label">Shipping</span>
+                    <span class="total-value">$21.00</span>
+                </div>
+                <div class="total-row total-final">
+                    <span class="total-label">Order Total</span>
+                    <span class="total-value">$13,068.00</span>
+                </div>
+            </div>
+
+            <!-- CHECKOUT BUTTON -->
+            <button class="btn btn-checkout">Proceed to Checkout</button>
+        </div>
+    </div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <!-- NEWSLETTER SECTION -->
+    <div class="newsletter-section">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Sign Up To Our Newsletter.</h2>
+                <p class="newsletter-subtitle">Be the first to hear about the latest offers.</p>
+            </div>
+
+            <div class="newsletter-form">
+                <input type="email" placeholder="Your Email" class="email-input">
+                <button class="subscribe-btn">Subscribe</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER CONTENT -->
+    <div class="footer-content">
+        <div class="footer-container">
+            <!-- Coluna 1: Informação -->
+            <div class="footer-column">
+                <h4 class="footer-title">Informação</h4>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">About Zip</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Search</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 2: PC Parts -->
+            <div class="footer-column">
+                <h4 class="footer-title">PC Parts</h4>
+                <ul class="footer-links">
+                    <li><a href="#">CPUs</a></li>
+                    <li><a href="#">Add On Cards</a></li>
+                    <li><a href="#">Hard Drives (Internal)</a></li>
+                    <li><a href="#">Graphic Cards</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Desktop PCs -->
+            <div class="footer-column">
+                <h4 class="footer-title">Desktop PCs</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Custom PCs</a></li>
+                    <li><a href="#">Servers</a></li>
+                    <li><a href="#">MSI All-In-One PCs</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 4: Laptops -->
+            <div class="footer-column">
+                <h4 class="footer-title">Laptops</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Everyday Use Notebooks</a></li>
+                    <li><a href="#">MSI Workstation Series</a></li>
+                    <li><a href="#">MSI Prestige Series</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- SOCIAL ICONS -->
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <a href="#" class="social-link" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

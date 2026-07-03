@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTech - Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="author" content="Miguel Couto Marques">
+</head>
+<body>
+    <!---MIGUEL COUTO MARQUES 2A1 36-->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+           <a href="index.html"> <img src="image 56.png" width="218.11px" height="86.33px"></a> 
+            </div>
+            
+            <nav class="nav">
+                 <a href="index.html" class="nav-link nav-inicio">
+                    <span>Início</span>
+                </a>
+                <a href="contato.html" class="nav-link">
+                    <span>Contato</span>
+                </a>
+                <a href="login.html" class="nav-link">
+                    <span>Cadastro</span>
+                </a>
+                <a href="about.html" class="nav-link">
+                    <span>Quem Somos</span>
+                </a>
+            </nav>
+            
+            <div class="header-actions">
+                
+                <button class="search-btn" title="Buscar" onclick="window.location.href='busca.html'">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="cart-btn" title="Carrinho" onclick="window.location.href='carrinho.html  '">
+                    <i class="fa fa-shopping-cart"></i> 
+                </button>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <nav class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span> > </span>
+            <span>Login</span>
+        </nav>
+
+        <h1 class="title">Customer Login</h1>
+
+        <div class="cards-grid">
+            <div class="card">
+                <h2 class="card-title">Registered Customers</h2>
+                <p class="card-subtitle">If you have an account, sign in with your email address.</p>
+
+                <form class="form">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" placeholder="Your Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" placeholder="Your Name" required>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-signin">Sign In</button>
+                        <a href="#" class="forgot-link">Forgot Your Password?</a>
+                    </div>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2 class="card-title">New Customer?</h2>
+                <p class="card-subtitle">Creating an account has many benefits:</p>
+
+                <ul class="benefits-list">
+                    <li>Check out faster</li>
+                    <li>Keep more than one address</li>
+                    <li>Track orders and more</li>
+                </ul>
+
+                <button class="btn-create">Create An Account</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+    <!-- NEWSLETTER SECTION -->
+    <div class="newsletter-section">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Sign Up To Our Newsletter.</h2>
+                <p class="newsletter-subtitle">Be the first to hear about the latest offers.</p>
+            </div>
+
+            <div class="newsletter-form">
+                <input type="email" placeholder="Your Email" class="email-input">
+                <button class="subscribe-btn">Subscribe</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER CONTENT -->
+    <div class="footer-content">
+        <div class="footer-container">
+            <!-- Coluna 1: Informação -->
+            <div class="footer-column">
+                <h4 class="footer-title">Informação</h4>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">About Zip</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Search</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 2: PC Parts -->
+            <div class="footer-column">
+                <h4 class="footer-title">PC Parts</h4>
+                <ul class="footer-links">
+                    <li><a href="#">CPUs</a></li>
+                    <li><a href="#">Add On Cards</a></li>
+                    <li><a href="#">Hard Drives (Internal)</a></li>
+                    <li><a href="#">Graphic Cards</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Desktop PCs -->
+            <div class="footer-column">
+                <h4 class="footer-title">Desktop PCs</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Custom PCs</a></li>
+                    <li><a href="#">Servers</a></li>
+                    <li><a href="#">MSI All-In-One PCs</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 4: Laptops -->
+            <div class="footer-column">
+                <h4 class="footer-title">Laptops</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Everyday Use Notebooks</a></li>
+                    <li><a href="#">MSI Workstation Series</a></li>
+                    <li><a href="#">MSI Prestige Series</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- SOCIAL ICONS -->
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <a href="#" class="social-link" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+       
+    </section>
+</body>
+</html>
